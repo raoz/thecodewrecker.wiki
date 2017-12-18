@@ -196,7 +196,7 @@ main {
     margin: auto;
     text-align: center;
 }
-.comic > img {
+.comic > a >img {
     width: 80%;
     margin: auto;
     border-radius: .5em;
