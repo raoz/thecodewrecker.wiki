@@ -18,7 +18,8 @@ https://material.io/color/#!/?view.left=0&view.right=0&primary.color=EA80FC&seco
    ========================================================================== */
 
 html {
-    color: ##1a237e;
+    color: #1a237e;
+    background-color: #888888;
     font-size: 1em;
     line-height: 1.4;
 }
@@ -116,7 +117,6 @@ header {
     box-sizing: border-box;
     display: flex;
     flex-direction: row;
-    margin: 0 0 0 .3em;
     justify-content: space-evenly;
 }
 
@@ -133,6 +133,11 @@ h1 small {
     font-size: .6em;
 }
 
+main {
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+
 .download-button {
     font-size: 3em;
     display: inline-block;
@@ -142,18 +147,80 @@ h1 small {
     -moz-border-radius: .5em;
     border-radius: .5em;
     text-decoration: none;
-    padding-left: .3em;
-    padding-right: .3em;
+#    padding: .1em;
     color: #fff;
     width: 1.6em;
     height: 1.6em;
+    text-align: center;
+}
+.download-button i {
+    vertical-align: middle;
 }
 
 
+.content {
+    box-sizing: border-box;
+    background-color: #ffc1e3;
+    padding: 1em 2em;
+    border-radius: 1em;
+    width: 85%;
+    box-shadow: 0 0 15px 5px #bf5f82;
+    margin: 1em auto auto;
+}
+
+.comic {
+    font-size: 2em;
+}
+
+#faq {
+    text-align: center;
+    font-size: 1.5em;
+}
+
+#faq ul {
+    list-style: none;
+}
 
 
+#faq li strong {
+    display: block;
+}
+
+#faq img {
+    width: 10em;
+}
+
+.comic {
+    width: 85%;
+    margin: auto;
+    text-align: center;
+}
+.comic > img {
+    width: 80%;
+    margin: auto;
+}
+
+#cracking {
+    box-sizing: border-box;
+    margin: auto;
+    padding: .5em 1em;
+    width: 60%;
+    background-color: #f48fb1;
+    border-radius: .4em;
+    color: #777777;
+}
+
+#cracking #correct {
+    color: #b0ff57;
+    font-weight: 700;
+}
 
 
+footer {
+    background-color: #bf5f82;
+    color: #ffffff;
+    text-align: center;
+}
 
 
 
