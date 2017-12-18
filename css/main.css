@@ -166,7 +166,7 @@ main {
     width: 85%;
     box-shadow: 0 0 15px 5px #bf5f82;
     margin: 1em auto auto;
-    min-width: 11em;
+    min-width: 12em;
 }
 
 .comic {
@@ -210,7 +210,7 @@ main {
     background-color: #f48fb1;
     border-radius: .4em;
     color: #777777;
-    min-width: 10em;
+    min-width: 9em;
 }
 
 #cracking #correct {
